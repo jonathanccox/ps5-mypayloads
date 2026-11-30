@@ -18,5 +18,15 @@
     "description": "Standalone payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games via Web UI.",
     "last_update": "2026-06-22",
     "version": "v1.0.3"
+  },
+  {
+    "name": "kstuff-ng",
+    "filename": "kstuff.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+    "description": "Applies low-level system patches that let unsigned homebrew apps, game dumps, patches, and fake packages (FPKGs) run on the console.",
+    "last_update": "2026-11-30",
+    "version": "v1.00"
   }
 ]
